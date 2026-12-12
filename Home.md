@@ -1,5 +1,15 @@
 # Gazan Wiki
 
+## Gazan 0.8.0
+
+Gazan запускает консольные программы и локальные HTTP-приложения без JVM. В языке появились `while`, `repeat`, присваивание, числовые сравнения и вызовы Discord и Telegram.
+
+- [Скачать Windows x64, исходники и расширение VS Code](https://github.com/wexter5/Gazan/releases/tag/v0.8.0)
+- [Синтаксис 0.8 и примеры](https://github.com/wexter5/Gazan/blob/v0.8.0/docs/english.md)
+- [Руководство по Discord и Telegram](https://github.com/wexter5/Gazan/blob/v0.8.0/docs/bots.md)
+
+## Архив прежних версий
+
 В Gazan 0.7.0 основной синтаксис использует английские ключевые слова и фигурные скобки. [Скачать компилятор и расширение VS Code](https://github.com/wexter5/Gazan/releases/tag/v0.7.0).
 
 ## Английский синтаксис Gazan 0.7
